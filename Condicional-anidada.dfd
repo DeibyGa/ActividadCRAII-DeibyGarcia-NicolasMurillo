@@ -1,0 +1,53 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+38
+'Bienvenidi@, indica tu edad porfavor'
+5
+1
+4
+edad
+7
+0
+1
+8
+edad>=18
+4
+1
+55
+'Todavia no puedes manejar, por que eres menor de edad'
+13
+4
+1
+104
+'Tienes licencia de conducir? Responde con un si o un no, y porfavor digite su respuesta entre comillas'
+5
+1
+8
+licencia
+7
+0
+1
+13
+licencia='si'
+4
+1
+90
+'No puedes manejar, debido a que te falta la licencia, pero cumples conla mayoria de edad'
+13
+4
+1
+67
+'Puedes manejar, ya que eres tanto mayor de edad y tienes licencia'
+13
+13
+4
+1
+14
+'Hasta pronto'
+1

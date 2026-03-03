@@ -1,0 +1,70 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+160
+'Bienvenid@, porfavor escoge un almiento: 1.pollo 2.carne 3.pescado. El que escojiste lo vas a indicar con el numero que le corresponde en la siguiente ventana'
+5
+1
+1
+a
+7
+0
+1
+3
+a=1
+7
+0
+1
+3
+a=2
+7
+0
+1
+3
+a=3
+7
+0
+1
+3
+a>3
+7
+0
+1
+4
+a<=0
+13
+13
+13
+13
+4
+1
+119
+'El numero que diste no esta dentro de la seleccion de alimentos, vuelve a intentarlo pero con las opciones existentes'
+13
+4
+1
+28
+'Tu eleccion fue el pescado'
+13
+13
+4
+1
+26
+'Tu eleccion fue la carne'
+13
+13
+4
+1
+25
+'Tu eleccion es el pollo'
+13
+4
+1
+38
+'Gracias por participar, hasta pronto'
+1
